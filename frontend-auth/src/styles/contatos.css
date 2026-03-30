@@ -1,0 +1,123 @@
+/* Container centralizado (padrão reutilizável) */
+.contato-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Card */
+.contato-box {
+  width: 100%;
+  max-width: 380px;
+  padding: 32px;
+  border-radius: 12px;
+
+  /* Glass effect */
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  /* Sombra moderna */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+  /* animação */
+  animation: fadeUp 0.5s ease;
+}
+
+/* Título */
+.contato-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Inputs (herdam do global, mas reforçando UX) */
+.contato-box input,
+.contato-box textarea {
+  resize: none;
+}
+
+/* Botão */
+.contato-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  color: white;
+
+  transition: all 0.3s ease;
+}
+
+/* Hover premium */
+.contato-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4);
+}
+
+.contato-btn.loading {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.input-error {
+  border: 2px solid var(--danger);
+}
+
+input:focus, textarea:focus {
+  outline: 2px solid var(--primary);
+}
+
+/* erro */
+.error-text {
+  color: #ef4444;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* sucesso */
+.success-text {
+  color: #22c55e;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* input erro */
+.input-error {
+  border: 2px solid #ef4444;
+}
+
+/* loading */
+.contato-btn.loading {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+/* Animação */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+  .contato-box {
+    padding: 24px;
+  }
+
+  .contato-title {
+    font-size: 22px;
+  }
+}

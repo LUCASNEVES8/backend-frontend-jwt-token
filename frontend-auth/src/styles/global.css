@@ -1,0 +1,85 @@
+:root {
+    --primary: #6366f1;
+    --secondary: #8b5cf6;
+    --success: #22c55e;
+    --danger: #ef4444;
+    --bg-dark: #0f172a;
+    --glass: rgba(255, 255, 255, 0.08);
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    min-height: 100vh;
+  }
+
+  html, body, #root {
+    height: 100%;
+  }
+  
+  /* container padrão centralizado */
+  .center-screen {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* efeito glass */
+  .glass {
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.1);
+  }
+  
+  /* inputs modernos */
+  input, textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 12px;
+    background: #f1f5f9;
+    transition: 0.3s;
+  }
+  
+  input:focus, textarea:focus {
+    outline: 2px solid var(--primary);
+    transform: scale(1.02);
+  }
+  
+  /* botões */
+  button {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+  }
+
+  @media (max-width: 768px) {
+    .navbar {
+      flex-direction: column;
+      gap: 10px;
+    }
+  
+    .login-box,
+    .adm-box,
+    .contato-box {
+      width: 90%;
+    }
+  }
